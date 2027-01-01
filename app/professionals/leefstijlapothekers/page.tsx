@@ -5,17 +5,11 @@ import { Card } from "@/components/ui/Card";
 import { canonical } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "De apotheker als leefstijlpartner",
+  title: "De apotheker en je leefstijl",
   description:
     "Minder koolhydraten eten en medicijnen gebruiken? Lees wat leefstijlapothekers voor je kunnen doen en waarom overleg over je medicatie belangrijk is.",
   ...canonical("/professionals/leefstijlapothekers"),
 };
-
-const AANBOD = [
-  "Meedenken over leefstijl en medicatie",
-  "Helpen bij verantwoord afbouwen van medicijnen",
-  "Je bloeddruk, bloedsuiker en buikomvang meten",
-];
 
 export default function LeefstijlapothekersPage() {
   return (
@@ -29,12 +23,12 @@ export default function LeefstijlapothekersPage() {
             ← Terug naar alle professionals
           </Link>
           <h1 className="font-serif text-4xl font-semibold text-forest-900">
-            De apotheker als leefstijlpartner
+            De apotheker en je leefstijl
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-ink-700">
             Minder koolhydraten eten kan je bloedsuiker en bloeddruk verlagen.
             Goed nieuws, maar je medicijnen moeten dan soms wel mee veranderen.
-            Juist daar is de apotheker onmisbaar.
+            Juist daar kan de apotheker helpen.
           </p>
         </div>
       </section>
@@ -68,13 +62,9 @@ export default function LeefstijlapothekersPage() {
             <h2 className="font-serif text-2xl font-semibold text-forest-900">
               Wat kunnen ze voor je doen?
             </h2>
-            <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-ink-700">
-              {AANBOD.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <p className="mt-3 text-sm text-ink-500">
-              Het aanbod kan per apotheek verschillen.
+            <p className="mt-3 leading-relaxed text-ink-700">
+              Ze denken met je mee over leefstijl en medicatie. Het aanbod kan
+              per apotheek verschillen.
             </p>
           </div>
 
