@@ -53,10 +53,12 @@ export function LinkButton({
   size = "md",
   children,
   className = "",
-}: CommonProps & { href: string }) {
+  external = false,
+}: CommonProps & { href: string; external?: boolean }) {
   return (
     <Link
       href={href}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={`${base} ${variantClasses[variant]} ${sizeClasses[size]} ${className}`}
     >
       {children}

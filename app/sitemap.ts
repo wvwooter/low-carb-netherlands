@@ -9,6 +9,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "",
     "/over-ons",
     "/professionals",
+    "/professionals/leefstijlapothekers",
     "/artikelen",
     "/boeken",
     "/recepten",
