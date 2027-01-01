@@ -274,6 +274,27 @@ export default async function HomePage() {
         </div>
       </section>
 
+      <section className="pb-16 sm:pb-20">
+        <div className="container-page">
+          <div className="flex flex-col items-start gap-4 rounded-2xl bg-forest-100 p-7 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h2 className="font-serif text-xl font-semibold text-forest-900">
+                Leefstijl én medicijnen?
+              </h2>
+              <p className="mt-1 text-forest-800">
+                Maak kennis met de leefstijlapothekers.
+              </p>
+            </div>
+            <LinkButton
+              href="/professionals/leefstijlapothekers"
+              className="shrink-0"
+            >
+              Lees meer →
+            </LinkButton>
+          </div>
+        </div>
+      </section>
+
       <section className="section bg-forest-50/40">
         <div className="container-page">
           <div className="mb-8 flex items-end justify-between">

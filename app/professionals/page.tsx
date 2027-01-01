@@ -85,6 +85,19 @@ export default async function ProfessionalsPage({ searchParams }: Props) {
             professionals met ervaring in low-carb en metabole gezondheid.
             Elk profiel is beoordeeld voordat het zichtbaar wordt.
           </p>
+          <div className="mt-6 flex flex-col items-start gap-3 rounded-2xl border border-ink-100 bg-white p-5 shadow-card sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-ink-700">
+              Leefstijl én medicijnen? Maak kennis met de leefstijlapothekers.
+            </p>
+            <LinkButton
+              href="/professionals/leefstijlapothekers"
+              variant="outline"
+              size="sm"
+              className="shrink-0"
+            >
+              Lees meer →
+            </LinkButton>
+          </div>
         </div>
       </section>
 
